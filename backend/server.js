@@ -53,8 +53,9 @@ app.use("/api/auth", authRoutes);
 app.use("/api/admin", adminRoutes); // ✅ ONLY THIS
 
 const PORT = process.env.PORT || 5000;
-const MONGO_URI =
-  process.env.MONGO_URI || "mongodb://127.0.0.1:27017/mern_auth";
+// const MONGO_URI =
+//   process.env.MONGO_URI || "mongodb://127.0.0.1:27017/mern_auth";
+const MONGO_URI = process.env.MONGO_URI;
 
 async function start() {
   try {
